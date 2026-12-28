@@ -8,6 +8,10 @@ nav_order: 3
 ---
 
 <style>
+.publication-source{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:0 0 1.45rem;padding:1.05rem 1.15rem;border:1px solid var(--global-divider-color);border-radius:12px;background:var(--global-bg-color)}
+.publication-source p{margin:0;font-size:.9rem;line-height:1.6;color:var(--global-text-color-light)}
+.publication-source a{display:inline-flex;gap:.45rem;align-items:center;padding:.65rem .9rem;border:1px solid var(--global-theme-color);border-radius:99px;color:var(--global-theme-color);font-weight:700;font-size:.9rem;text-decoration:none;white-space:normal}
+.publication-source a:hover,.publication-source a:focus-visible{background:var(--global-theme-color);color:#fff;text-decoration:none}
 .publication-controls{display:flex;justify-content:flex-end;align-items:center;width:100%;margin:0 0 .9rem}
 .publication-controls .publication-search{width:50%;max-width:430px;min-width:200px;display:block;box-sizing:border-box;min-height:43px;border:1px solid var(--global-divider-color);border-radius:9px;padding:.55rem .9rem;background:var(--global-bg-color);color:var(--global-text-color)}
 .publication-controls .publication-search:focus{outline:2px solid var(--global-theme-color);outline-offset:2px}
@@ -35,6 +39,11 @@ nav_order: 3
 @media(prefers-reduced-motion:reduce){.publication-tabs button{transition:none}}
 </style>
 
+<div class="publication-source">
+  <p>Peer-reviewed publications, preprints, presentations and patents. Visit Google Scholar for the latest indexed works.</p>
+  <a href="https://scholar.google.com/citations?hl=en&amp;user=kJnV_74AAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer" aria-label="View Barathi Subramanian's Google Scholar profile, sorted by publication date">Google Scholar (newest first) <i class="ai ai-google-scholar" aria-hidden="true"></i></a>
+</div>
+
 <div class="publication-controls">
   <label class="sr-only" for="bibsearch">Search publications</label>
   <input id="bibsearch" class="publication-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search publications" aria-controls="publication-list">
@@ -44,6 +53,7 @@ nav_order: 3
   <button type="button" data-publication-filter="all" aria-pressed="true">All</button>
   <button type="button" data-publication-filter="journal" aria-pressed="false">Journals</button>
   <button type="button" data-publication-filter="conference" aria-pressed="false">Conferences</button>
+  <button type="button" data-publication-filter="preprint" aria-pressed="false">Preprints</button>
   <button type="button" data-publication-filter="book" aria-pressed="false">Books</button>
   <button type="button" data-publication-filter="patent" aria-pressed="false">Patents</button>
 </nav>
