@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">5G communication networks research thumbnail</title>
+<desc id="desc">Concept illustration of a 5G cell tower connected to cloud core, network slices, and edge devices.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13244f"/><stop offset=".58" stop-color="#26346b"/><stop offset="1" stop-color="#285b84"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#79e7ec"/><stop offset="1" stop-color="#b5a6ff"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<rect width="960" height="540" rx="30" fill="url(#bg)"/>
+<ellipse cx="730" cy="200" rx="290" ry="205" fill="#4380c9" opacity=".24" filter="url(#blur)"/>
+<ellipse cx="180" cy="470" rx="260" ry="190" fill="#6947a9" opacity=".32" filter="url(#blur)"/>
+<g stroke="#8ec5fa" stroke-width="2.6" stroke-linecap="round" opacity=".65" fill="none">
+<path d="M484 290 L700 192 L814 287 M484 290 L700 370 L814 287 M484 290 L248 178 M484 290 L250 399"/>
+<path d="M700 192 L700 370"/>
+</g>
+<g fill="#81d9f7" opacity=".8"><circle cx="484" cy="290" r="7"/><circle cx="700" cy="192" r="6"/><circle cx="700" cy="370" r="6"/><circle cx="248" cy="178" r="6"/><circle cx="250" cy="399" r="6"/></g>
+<g transform="translate(390 158)" stroke="url(#glow)" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none">
+  <path d="M94 132 L54 264 L134 264 Z"/>
+  <path d="M94 132 L94 264 M74 195 H114 M62 235 H126"/>
+  <path d="M58 128 Q92 88 130 128 M36 101 Q92 40 150 101 M17 77 Q92 -12 169 77" stroke-width="6" opacity=".9"/>
+</g>
+<g transform="translate(650 128)">
+<rect width="160" height="75" rx="20" fill="#1e4d78" stroke="#74d7ed" stroke-width="3"/>
+<text x="80" y="32" fill="#dcf9ff" text-anchor="middle" font-size="21" font-family="Arial,sans-serif" font-weight="700">CORE</text>
+<text x="80" y="55" fill="#a5d7e8" text-anchor="middle" font-size="17" font-family="Arial,sans-serif">NETWORK</text>
+</g>
+<g transform="translate(660 340)">
+<rect width="154" height="68" rx="19" fill="#3b3d79" stroke="#b3a2ff" stroke-width="3"/>
+<text x="77" y="28" fill="#f0eaff" text-anchor="middle" font-size="18" font-family="Arial,sans-serif" font-weight="700">NETWORK</text>
+<text x="77" y="50" fill="#cfbcff" text-anchor="middle" font-size="18" font-family="Arial,sans-serif">SLICING</text>
+</g>
+<g transform="translate(165 130)">
+<rect width="168" height="75" rx="19" fill="#16416a" stroke="#85d5f5" stroke-width="3"/>
+<text x="84" y="31" fill="#d4f3ff" text-anchor="middle" font-size="20" font-family="Arial,sans-serif" font-weight="700">5G ACCESS</text>
+<text x="84" y="55" fill="#a8d6ee" text-anchor="middle" font-size="16" font-family="Arial,sans-serif">RAN</text>
+</g>
+<g transform="translate(165 374)">
+<rect width="168" height="71" rx="19" fill="#204e70" stroke="#80e6e7" stroke-width="3"/>
+<text x="84" y="29" fill="#dcffff" text-anchor="middle" font-size="20" font-family="Arial,sans-serif" font-weight="700">EDGE</text>
+<text x="84" y="52" fill="#b0edef" text-anchor="middle" font-size="17" font-family="Arial,sans-serif">COMPUTING</text>
+</g>
+<rect x="38" y="34" width="126" height="56" rx="15" fill="#ffffff" opacity=".11"/>
+<text x="101" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" fill="#fff" font-weight="800">5G</text>
+<text x="40" y="505" font-family="Arial,sans-serif" font-size="24" fill="#d5e7ff" font-weight="700">ARCHITECTURE &amp; NETWORK MANAGEMENT</text>
+</svg>
