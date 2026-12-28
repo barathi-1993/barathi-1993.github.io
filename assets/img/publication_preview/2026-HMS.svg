@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="title desc">
+<title id="title">HMS bounded harmonic-mean perturbations</title>
+<desc id="desc">Original illustrative schematic of a base optimizer step, harmonic-mean correction, and bounded parameter perturbation.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#19264d"/>
+    <stop offset=".53" stop-color="#343572"/>
+    <stop offset="1" stop-color="#5a2d70"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" x2="1">
+    <stop offset="0" stop-color="#67cde9"/>
+    <stop offset=".5" stop-color="#9fead7"/>
+    <stop offset="1" stop-color="#e8a2e7"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="900" height="540" rx="18" fill="url(#background)"/>
+<circle cx="706" cy="70" r="130" fill="#7b71d0" opacity=".14"/>
+<circle cx="844" cy="455" r="168" fill="#b06fbd" opacity=".09"/>
+<g fill="#ffffff" font-family="Arial, Helvetica, sans-serif">
+ <text x="51" y="104" font-size="66" font-weight="800" letter-spacing="2">HMS</text>
+ <text x="52" y="147" font-size="23" font-weight="600" fill="#e3daff">BOUNDED HARMONIC-MEAN PERTURBATIONS</text>
+ <text x="52" y="180" font-size="17" fill="#d0d0ee">SGD-family regression optimization</text>
+</g>
+<g stroke="url(#accent)" stroke-width="3.2" fill="none" stroke-linecap="round">
+  <path d="M167 319H319"/>
+  <path d="M553 319H703"/>
+  <path d="M307 308L321 319L307 330"/>
+  <path d="M691 308L705 319L691 330"/>
+</g>
+<g>
+ <rect x="55" y="265" width="215" height="110" rx="17" fill="#263b63" stroke="#77d4e9" stroke-width="2"/>
+ <rect x="340" y="250" width="235" height="138" rx="19" fill="#433971" stroke="#c6b1ed" stroke-width="2"/>
+ <rect x="724" y="265" width="135" height="110" rx="16" fill="#4c3976" stroke="#e6aae8" stroke-width="2"/>
+</g>
+<g fill="#ffffff" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+ <text x="162" y="304" font-size="17" font-weight="700">Base update</text>
+ <text x="162" y="332" font-size="16" fill="#c1e5f4">SGD-family</text>
+ <text x="162" y="351" font-size="14" fill="#c1e5f4">optimizer</text>
+ <text x="458" y="288" font-size="18" font-weight="700">Harmonic-mean</text>
+ <text x="458" y="313" font-size="18" font-weight="700">correction</text>
+ <text x="458" y="350" font-size="15" fill="#e5d1fa">History dependent</text>
+ <text x="458" y="369" font-size="15" fill="#e5d1fa">and bounded</text>
+ <text x="792" y="304" font-size="17" font-weight="700">Updated</text>
+ <text x="792" y="328" font-size="17" font-weight="700">weights</text>
+ <text x="792" y="349" font-size="13" fill="#f1d6f5">Perturbed</text>
+</g>
+<g stroke="#acc5fa" stroke-width="1.6" fill="none" opacity=".5">
+ <path d="M53 449C168 416 223 492 340 450S550 418 654 447S805 468 865 429"/>
+ <path d="M53 463C173 430 220 506 342 464S553 431 657 462S808 482 865 444" stroke="#de9fdf"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#c7c5ef" font-size="15">
+ <text x="53" y="503">Conceptual thumbnail · arXiv:2612.27937</text>
+</g>
+</svg>
