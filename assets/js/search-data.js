@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Education, research experience, technical capabilities and professional service.",
+          description: "Curriculum vitae of Barathi Subramanian.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
