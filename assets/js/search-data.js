@@ -57,6 +57,11 @@ ninja.data = [{
           description: "Webcam-based affective computing and landmark-driven decision-support prototyping",
           section: "Projects",handler: () => {
               window.location.href = "/projects/10_emotion_recognition/";
+            },},{id: "projects-clinical-electrophoresis-ai-spep-and-ife",
+          title: 'Clinical Electrophoresis AI (SPEP and IFE)',
+          description: "Ongoing research on M-protein peak quantification and abnormal monoclonal-band localization in clinical electrophoresis.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/11_clinical_electrophoresis/";
             },},{id: "projects-starc-9",
           title: 'STARC-9',
           description: "Large-scale multi-class tissue classification dataset for colorectal cancer histopathology",
