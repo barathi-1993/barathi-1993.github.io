@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-research",
           title: "Research",
-          description: "Funded research projects spanning medical AI, computer vision, multimodal learning, and intelligent systems.",
+          description: "Selected research projects spanning medical AI, computer vision, multimodal learning, and intelligent systems.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -74,7 +74,7 @@ ninja.data = [{
               window.location.href = "/projects/3_mufasa/";
             },},{id: "projects-triage-mil",
           title: 'TRIAGE-MIL',
-          description: "Instance selection and semantic hypergraph modeling for WSI survival prediction",
+          description: "Multi-axis instance selection and semantic hypergraph modeling for WSI survival prediction",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_triage_mil/";
             },},{id: "projects-gesture2music",
