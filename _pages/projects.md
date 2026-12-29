@@ -62,7 +62,7 @@ My research focuses on developing reliable, end-to-end AI systems, from data col
   <button type="button" class="research-filter" data-research-filter="efficient-deep-learning" aria-controls="research-programs" aria-pressed="false">Efficient Deep Learning</button>
   <button type="button" class="research-filter" data-research-filter="document-intelligence" aria-controls="research-programs" aria-pressed="false">Document Intelligence</button>
 </div>
-<p class="research-filter-count" id="research-filter-count" role="status" aria-live="polite">Showing all 6 research projects</p>
+<p class="research-filter-count" id="research-filter-count" role="status" aria-live="polite">Showing all 7 research projects</p>
 
 <div class="research-programs" id="research-programs">
   <article class="research-program" data-research-tags="medical-ai computer-vision">
@@ -98,9 +98,29 @@ My research focuses on developing reliable, end-to-end AI systems, from data col
         <li>Use QuPath for tumor-region annotations and reference-label quality assurance.</li>
         <li>Curate large-scale, tile-level histopathology datasets for benchmarking and reproducible evaluation.</li>
         <li>Train and integrate image and multimodal foundation models for biomedical analysis and reporting.</li>
-        <li>In ongoing clinical electrophoresis research, develop M-protein peak detection and quantification from serum protein electrophoresis profiles, and abnormal monoclonal-band localization in immunofixation gel images.</li>
+        <li>Related clinical electrophoresis analysis of SPEP peaks and immunofixation gels is presented as a separate research project below.</li>
       </ul>
       <p class="research-detail-link"><a href="{{ '/projects/2_digital_pathology_pipeline/' | relative_url }}">Read the digital pathology project overview →</a></p>
+    </details>
+  </article>
+
+  <article class="research-program" data-research-tags="medical-ai" data-research-id="clinical-electrophoresis">
+    <div class="research-area">Clinical Laboratory AI · Medical Signal and Image Analysis</div>
+    <h2>Clinical Electrophoresis AI: SPEP and Immunofixation</h2>
+    <div class="research-meta">
+      <div class="research-period">Ongoing research</div>
+      <div><strong>Scope:</strong> SPEP densitometry and immunofixation gel analysis</div>
+    </div>
+    <p class="research-overview">Developing an AI-assisted workflow for the detection and quantification of candidate monoclonal-protein (M-protein) peaks in serum protein electrophoresis profiles, alongside localization of abnormal monoclonal bands in immunofixation gel images.</p>
+    <details>
+      <summary>Research objectives &amp; contributions</summary>
+      <ul>
+        <li>Develop approaches to identify candidate M-protein peaks in SPEP densitometry traces and quantify peak regions.</li>
+        <li>Locate candidate abnormal monoclonal bands in IFE gel images.</li>
+        <li>Present quantitative and image-derived findings in a research-review workflow.</li>
+        <li>Continue evaluation and development; no clinical validation or diagnostic approval is claimed.</li>
+      </ul>
+      <p class="research-detail-link"><a href="{{ '/projects/11_clinical_electrophoresis/' | relative_url }}">Read the clinical electrophoresis project overview →</a></p>
     </details>
   </article>
 
