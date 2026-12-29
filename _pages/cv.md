@@ -24,7 +24,8 @@ nav_order: 6
 @media(max-width:700px){.cv-document-viewer object{height:78vh;min-height:480px}.cv-document-actions a{flex:1;justify-content:center}.cv-document-intro{margin-bottom:1rem}}
 </style>
 
-{% assign cv_document_url = '/assets/pdf/Barathi_Subramanian_CV.pdf' | relative_url %}
+{% comment %}Use the site's cache-busting filter so replacing the PDF invalidates cached links and embeds.{% endcomment %}
+{% assign cv_document_url = '/assets/pdf/Barathi_Subramanian_CV.pdf' | relative_url | bust_file_cache %}
 
 <div class="cv-document-intro">
   <h2>Barathi Subramanian</h2>
