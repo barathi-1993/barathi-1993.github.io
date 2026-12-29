@@ -26,10 +26,14 @@ The dataset was developed to support foundation-model-based histopathology analy
 
 ## Key Contributions
 
-- Curated a large-scale tile-level tissue classification dataset for colorectal cancer histopathology.
-- Designed sample collection strategies to improve morphological diversity and class balance.
-- Supported benchmarking and reproducible research for pathology foundation models.
-- Built dataset preparation workflows for whole-slide image tiles and tissue-type classification.
+- Co-led construction of a 630,000-tile dataset across nine colorectal tissue classes, with source slides from 200 patients.
+- Co-developed the DeepCluster++ sampling and curation approach to improve morphological diversity and class balance.
+- Contributed to tissue labeling, tile-level preparation, and quality-assurance workflows for reproducible benchmarking.
+- Evaluated 17 classification and foundation-model baselines on held-out validation data.
+
+## Reported evaluation
+
+The updated CV reports **99.00% accuracy on Stanford validation data** and **98.85% on TCGA** for CTransPath trained using STARC-9. These are validation results for the reported experimental settings, not a claim of general clinical performance.
 
 ## Methods / Tools
 
@@ -45,3 +49,5 @@ The dataset was developed to support foundation-model-based histopathology analy
 Barathi Subramanian*, Rathinaraja Jeyaraj*, Mitchell Nevin Peterson, Terry Guo, Nigam Shah, Curtis Langlotz, Andrew Y. Ng, Jeanne Shen, “STARC-9: A Large-scale Dataset for Multi-Class Tissue Classification for CRC Histopathology,” NeurIPS 2025 Datasets and Benchmarks Track.
 
 *Equal contribution.
+
+[Official NeurIPS paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/f90cd97544e17dfd76af5c4f1b698a50-Abstract-Datasets_and_Benchmarks_Track.html) · [STARC-9 dataset](https://huggingface.co/datasets/Path2AI/STARC-9)

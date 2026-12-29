@@ -2,7 +2,7 @@
 layout: page
 title: Research
 permalink: /projects/
-description: Funded research projects spanning medical AI, computer vision, multimodal learning, and intelligent systems.
+description: Selected research projects spanning medical AI, computer vision, multimodal learning, and intelligent systems.
 nav: true
 nav_order: 2
 ---
@@ -37,6 +37,15 @@ nav_order: 2
 .research-visual figcaption{text-align:center;font-size:.76rem;color:var(--global-text-color-light);padding:.48rem .35rem .3rem}
 .research-program .research-meta{margin-bottom:.6rem}
 .research-program .research-overview{font-size:1rem}
+.research-featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:.3rem 0 1rem}
+.research-feature{display:flex;flex-direction:column;gap:.28rem;padding:.82rem .88rem;border:1px solid var(--global-divider-color);border-radius:10px;background:var(--global-bg-color);color:var(--global-text-color);text-decoration:none;min-width:0;line-height:1.45}
+.research-feature:hover,.research-feature:focus-visible{text-decoration:none;color:var(--global-text-color);border-color:var(--global-theme-color);box-shadow:0 4px 14px rgba(70,40,110,.08)}
+.research-feature:focus-visible{outline:2px solid var(--global-theme-color);outline-offset:2px}
+.research-feature strong{font-size:.94rem;line-height:1.3}
+.research-feature span:last-child{font-size:.82rem;line-height:1.5;color:var(--global-text-color-light)}
+.research-feature .research-feature-type{font-size:.69rem;line-height:1.4;letter-spacing:.02em;font-weight:700;color:var(--global-theme-color);text-transform:uppercase}
+@media(max-width:830px){.research-featured{grid-template-columns:1fr}}
+
 @media(prefers-reduced-motion:reduce){.research-filter{transition:none}}
 @media(max-width:650px){.research-program h2{font-size:1.12rem}.research-visual{margin:.3rem -.25rem .9rem}.research-visual img{min-height:110px}.research-visual figcaption{font-size:.7rem}}
 </style>
@@ -65,6 +74,23 @@ My research focuses on developing reliable, end-to-end AI systems, from data col
     </figure>
     <div class="research-meta"><div class="research-period">Jul 2024 to Present</div><div><strong>Funder:</strong> National Institutes of Health (NIH), USA</div><div><strong>Role:</strong> Postdoctoral Researcher</div></div>
     <p class="research-overview">Developing end-to-end whole-slide image (WSI) and multimodal histopathology pipelines, with an emphasis on scalable image processing, trustworthy data quality, pathology foundation models, and reproducible downstream analysis.</p>
+    <div class="research-featured" aria-label="Selected computational pathology projects">
+      <a class="research-feature" href="{{ '/projects/1_starc9/' | relative_url }}">
+        <span class="research-feature-type">NeurIPS 2025 · Equal first author</span>
+        <strong>STARC-9</strong>
+        <span>630,000 tiles from 200 patients across nine colorectal tissue classes.</span>
+      </a>
+      <a class="research-feature" href="{{ '/projects/4_triage_mil/' | relative_url }}">
+        <span class="research-feature-type">MICCAI 2026 · First author</span>
+        <strong>TRIAGE-MIL</strong>
+        <span>Survival modeling evaluated across six cancer cohorts against 13 baselines.</span>
+      </a>
+      <a class="research-feature" href="{{ '/projects/3_mufasa/' | relative_url }}">
+        <span class="research-feature-type">arXiv preprint · Co-author</span>
+        <strong>MUFASA</strong>
+        <span>Information utility-aware WSI preprocessing and evaluation.</span>
+      </a>
+    </div>
     <details><summary>Research objectives &amp; contributions</summary>
       <ul>
         <li>Build workflows for WSI and tile-level tissue classification, tumor segmentation, and image-text analysis.</li>
@@ -72,7 +98,7 @@ My research focuses on developing reliable, end-to-end AI systems, from data col
         <li>Use QuPath for tumor-region annotations and reference-label quality assurance.</li>
         <li>Curate large-scale, tile-level histopathology datasets for benchmarking and reproducible evaluation.</li>
         <li>Train and integrate image and multimodal foundation models for biomedical analysis and reporting.</li>
-        <li>In related clinical laboratory AI work, develop automated analysis of serum protein electrophoresis and immunofixation electrophoresis, including monoclonal peak quantification and abnormal-band detection.</li>
+        <li>In ongoing clinical electrophoresis research, develop M-protein peak detection and quantification from serum protein electrophoresis profiles, and abnormal monoclonal-band localization in immunofixation gel images.</li>
       </ul>
       <p class="research-detail-link"><a href="{{ '/projects/2_digital_pathology_pipeline/' | relative_url }}">Read the digital pathology project overview →</a></p>
     </details>
@@ -112,6 +138,7 @@ My research focuses on developing reliable, end-to-end AI systems, from data col
         <li>Extract timestamped face, hand, and pose landmark sequences using MediaPipe.</li>
         <li>Train GRU-based models to learn the temporal dynamics of human gestures.</li>
         <li>Map recognized gestures into language or musical representations for interactive output.</li>
+        <li>Reported 95% test accuracy for 13 Indian Sign Language signs versus 85% for a standard GRU; a related LSA64 evaluation reported 99.92% accuracy.</li>
       </ul>
       <p class="research-detail-link"><a href="{{ '/projects/6_gesture_recognition_isl/' | relative_url }}">Read the gesture recognition project overview →</a></p>
     </details>
@@ -131,6 +158,7 @@ My research focuses on developing reliable, end-to-end AI systems, from data col
         <li>Enhance YOLOv5 for small-object detection through PANet and weighted BiFPN feature fusion.</li>
         <li>Explore architectural simplifications to reduce parameters and floating-point operations.</li>
         <li>Evaluate on 1,025 original sign images expanded through augmentation to approximately 15,000 samples.</li>
+        <li>In related AED-Net work (2024), F1 improved from 0.57 to 0.73 versus YOLOv5 with approximately 10% fewer parameters; this result does not describe LF-YOLOv5.</li>
       </ul>
       <p class="research-detail-link"><a href="{{ '/projects/8_disabled_sign_detection/' | relative_url }}">Read the object detection project overview →</a></p>
     </details>
@@ -176,6 +204,6 @@ My research focuses on developing reliable, end-to-end AI systems, from data col
   </article>
 </div>
 
-<p class="research-note">Research projects summarize the broader work and responsibilities. Manuscript titles, acceptance status, and publication links are presented separately under <a href="{{ '/publications/' | relative_url }}">Publications</a>.</p>
+<p class="research-note">Research projects summarize the broader work and responsibilities. Manuscript titles, publication status, and official paper links are presented separately under <a href="{{ '/publications/' | relative_url }}">Publications</a>.</p>
 
 <script src="{{ '/assets/js/research-filters.js' | relative_url | bust_file_cache }}" defer></script>

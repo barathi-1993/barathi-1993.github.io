@@ -27,12 +27,18 @@ This research brings together the major stages of building reproducible AI syste
 - Used QuPath for tumor-region annotation and quality assurance of reference labels.
 - Curated large-scale tissue-tile datasets to support robust experimentation and reproducible model evaluation.
 
+## Representative projects
+
+- [STARC-9]({{ '/projects/1_starc9/' | relative_url }}): Equal-first-author work on a nine-class, 630,000-tile colorectal cancer histopathology dataset and DeepCluster++ curation.
+- [TRIAGE-MIL]({{ '/projects/4_triage_mil/' | relative_url }}): First-author survival modeling with multi-axis instance selection and semantic hypergraphs, evaluated on six cancer cohorts.
+- [MUFASA]({{ '/projects/3_mufasa/' | relative_url }}): Co-authored preprocessing research that removes artifacts and low-information tiles while retaining diagnostically useful tissue.
+
 ## Related clinical laboratory automation
 
-In related collaborative work, developed AI-assisted workflows for serum protein electrophoresis (SPE) and immunofixation electrophoresis (IFE), including:
+In related ongoing collaborative work, developing AI-assisted workflows for serum protein electrophoresis (SPEP) and immunofixation electrophoresis (IFE), including:
 
-- Detecting and quantifying candidate monoclonal (M-protein) peaks in electrophoretic profiles.
-- Detecting abnormal monoclonal bands in electrophoresis gel images.
+- Detecting and quantifying candidate monoclonal (M-protein) peaks in SPEP densitometry profiles.
+- Localizing abnormal monoclonal bands in immunofixation gel images.
 - Integrating quantitative and image-derived signals into report-oriented analysis workflows.
 
 This clinical chemistry work is described separately from the NIH-funded histopathology pipeline; the funding listed above is not intended as a claim about its specific funding source.

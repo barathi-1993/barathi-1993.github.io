@@ -30,8 +30,12 @@ This project studied how to recognize small disabled-parking signs in complex im
 - Explored reducing feature-map computation to lower model complexity.
 - Conducted experiments using 1,025 original disabled-sign images, augmented to approximately 15,000 training and evaluation samples.
 
+## Related AED-Net research
+
+The later **AED-Net** study (JKICS, 2024) reported an improvement in F1 from **0.57 to 0.73** compared with YOLOv5, with approximately **10% fewer parameters**. These AED-Net findings are separate from the LF-YOLOv5 experiments described above.
+
 ## Methods
 
 YOLOv5, object detection, PANet, weighted BiFPN, feature fusion, data augmentation, efficient deep learning.
 
-*Note: The figures above describe the project scope and dataset preparation; no independent benchmark score is claimed here.*
+*Note: The conceptual figure depicts the LF-YOLOv5 project workflow. The numerical results above belong to the related AED-Net work.*
