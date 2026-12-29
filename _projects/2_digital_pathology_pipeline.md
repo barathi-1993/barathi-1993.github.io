@@ -35,11 +35,13 @@ This research brings together the major stages of building reproducible AI syste
 
 ## Related clinical laboratory automation
 
-In related ongoing collaborative work, developing AI-assisted workflows for serum protein electrophoresis (SPEP) and immunofixation electrophoresis (IFE), including:
+This separate, ongoing clinical laboratory AI project develops workflows for serum protein electrophoresis (SPEP) and immunofixation electrophoresis (IFE), including:
 
 - Detecting and quantifying candidate monoclonal (M-protein) peaks in SPEP densitometry profiles.
 - Localizing abnormal monoclonal bands in immunofixation gel images.
 - Integrating quantitative and image-derived signals into report-oriented analysis workflows.
+
+For the research objectives and scope, see [Clinical Electrophoresis AI: SPEP and IFE]({{ '/projects/11_clinical_electrophoresis/' | relative_url }}).
 
 This clinical chemistry work is described separately from the NIH-funded histopathology pipeline; the funding listed above is not intended as a claim about its specific funding source.
 
