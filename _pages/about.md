@@ -2,7 +2,7 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Computer Vision · Medical AI · Applied Machine Learning
+subtitle: Computer Vision · Multimodal & Agentic AI · Foundation Models · Computational Pathology
 hide_title_block: true
 profile: false
 selected_papers: false
@@ -49,7 +49,7 @@ latest_posts:
 <section class="greeting-hero" aria-label="Introduction">
   <div>
     <h2 class="greeting-title">Hi There,<br>I'm <span class="name">Barathi Subramanian</span></h2>
-    <p class="greeting-role">I work in <span id="rotating-research-role">Computer Vision</span><span aria-hidden="true"> |</span></p>
+    <p class="greeting-role">I work in <span id="rotating-research-role" aria-live="off">Computer Vision · Multimodal &amp; Agentic AI · Foundation Models · Computational Pathology</span><span aria-hidden="true"> |</span></p>
     <p class="greeting-description">Developing research-driven, practical AI systems across computational pathology, multimodal medical imaging, and applied machine learning.</p>
     <a class="greeting-action" href="{{ '/about-me/' | relative_url }}">About Me <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
   </div>
@@ -60,11 +60,58 @@ latest_posts:
 
 
 <script>
-document.addEventListener("DOMContentLoaded",function(){
-  const el=document.getElementById("rotating-research-role");
-  if(!el||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  const roles=["Computer Vision","Medical AI","Multimodal Learning","Applied Machine Learning"];
-  let i=0;
-  window.setInterval(function(){i=(i+1)%roles.length;el.textContent=roles[i]},1700);
-});
+(function () {
+  const roles = [
+    "Computer Vision",
+    "Multimodal & Agentic AI",
+    "Foundation Models",
+    "Computational Pathology"
+  ];
+
+  function startRoleRotation() {
+    const element = document.getElementById("rotating-research-role");
+    if (!element || element.dataset.rotationInitialized === "true") return;
+    element.dataset.rotationInitialized = "true";
+
+    const reducedMotion = window.matchMedia
+      ? window.matchMedia("(prefers-reduced-motion: reduce)")
+      : null;
+    let roleIndex = 0;
+    let rotationTimer = null;
+
+    function updateMotionPreference() {
+      if (rotationTimer !== null) {
+        window.clearInterval(rotationTimer);
+        rotationTimer = null;
+      }
+
+      if (reducedMotion && reducedMotion.matches) {
+        // Show every research area instead of leaving the first one frozen.
+        element.textContent = roles.join(" · ");
+        return;
+      }
+
+      roleIndex = 0;
+      element.textContent = roles[roleIndex];
+      rotationTimer = window.setInterval(function () {
+        if (document.hidden) return;
+        roleIndex = (roleIndex + 1) % roles.length;
+        element.textContent = roles[roleIndex];
+      }, 2200);
+    }
+
+    updateMotionPreference();
+    if (reducedMotion && reducedMotion.addEventListener) {
+      reducedMotion.addEventListener("change", updateMotionPreference);
+    } else if (reducedMotion && reducedMotion.addListener) {
+      reducedMotion.addListener(updateMotionPreference);
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", startRoleRotation, { once: true });
+  } else {
+    startRoleRotation();
+  }
+})();
 </script>
